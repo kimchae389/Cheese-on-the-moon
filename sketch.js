@@ -30,7 +30,7 @@ function draw() {
     mouseMover.position.x, mouseMover.position.y
   );
 
-  if (distance < 130>) {
+  if (distance < 130) {
     let wind =  p5.Vector.sub(
       mouseMover.position,
      createVector(mouseX, mouseY)

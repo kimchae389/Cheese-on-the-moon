@@ -6,7 +6,6 @@ class Mover {
     this.velocity = createVector(0, 0);
     this.acceleration = createVector(0, 0);
   }
-}
 
   applyForce(force) {
     let f = p5.Vector.div(force, this.mass);
@@ -16,13 +15,13 @@ class Mover {
   update() {
     this.velocity.add(this.acceleration);
 
-    if (this.type === "mouse") {
+    if (this.type === "mouse"){
       this.velocity.limit(4);
+    }
 
     this.position.add(this.velocity);
     this.acceleration.mult(0);
   }
-}
 
   show() {
     textAlign(CENTER, CENTER);
@@ -39,9 +38,10 @@ class Mover {
   }
 
   checkEdges() {
-    if (this.position.x > width|| this.position.x < 0) {
+    if (this.position.x > width || this.position.x < 0) {
       this.velocity.x *= -1;
-      if (this.position.y > height) {
+    }
+     if (this.position.y > height) {
       this.velocity.y *= -1;
     }
 
