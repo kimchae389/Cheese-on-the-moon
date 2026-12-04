@@ -25,6 +25,10 @@ function draw() {
   let gravity = createVector(0, 0.015);
   cheese.applyForce(gravity);
 
+  let mouseGravity = createVector(0, 0.005);
+  mouseMover.applyForce(mouseGravity);
+
+
   if (mouseIsPressed) {
     let wind = createVector(0.1, 0);
     mouseMover.applyForce(wind);

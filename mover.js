@@ -51,8 +51,8 @@ class Mover {
         this.velocity.y *= -1;
     }
 
-    if (this.type === "mouse" && this.position.y > height - 20) {
-    this.position.y = height - 20;
+    if (this.type === "mouse" && this.position.y > height - 284) {
+    this.position.y = height - 284;
     this.velocity.y *= -1;
   }
 
