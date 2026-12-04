@@ -29,13 +29,6 @@ function draw() {
     let wind = createVector(0.1, 0);
     mouseMover.applyForce(wind);
   }
-
-
-    wind.normalize();
-    wind.mult(0.8);
-
-    mouseMover.applyForce(wind);
-  }
   
   cheese.update();
   cheese.checkEdges();
@@ -44,3 +37,4 @@ function draw() {
   mouseMover.update();
   mouseMover.checkEdges();
   mouseMover.show();
+}
