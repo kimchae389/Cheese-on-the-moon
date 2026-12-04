@@ -25,16 +25,11 @@ function draw() {
   let gravity = createVector(0, 0.015);
   cheese.applyForce(gravity);
 
-  let distance = dist(
-    mouseX, mouseY,
-    mouseMover.position.x, mouseMover.position.y
-  );
+  if (mouseIsPressed) {
+    let wind = createVector(0.1, 0);
+    mouseMover.applyForce(wind);
+  }
 
-  if (distance < 130) {
-    let wind =  p5.Vector.sub(
-      mouseMover.position,
-     createVector(mouseX, mouseY)
-    );
 
     wind.normalize();
     wind.mult(0.8);
@@ -49,4 +44,3 @@ function draw() {
   mouseMover.update();
   mouseMover.checkEdges();
   mouseMover.show();
-}
