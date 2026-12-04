@@ -38,16 +38,27 @@ class Mover {
   }
 
   checkEdges() {
-    if (this.position.x > width || this.position.x < 0) {
+    if (this.position.x > width -20){
+      this.position.x = width -20;
+      this.velocity.x *= -1;
+    } else if (this.position.x < 20){
+      this.position.x = 20;
       this.velocity.x *= -1;
     }
-     if (this.position.y > height) {
-      this.velocity.y *= -1;
+
+     if (this.position.y < 20) {
+        this.position.y = 20;
+        this.velocity.y *= -1;
     }
+
+    if (this.type === "mouse" && this.position.y > height - 20) {
+    this.position.y = height - 20;
+    this.velocity.y *= -1;
+  }
 
     if (this.type === "cheese" && this.position.y > height - 284) {
       this.position.y = height - 284;
-      this.velocity.y = 0;
+      this.velocity.y = -1;
     }
   }
-}
+  }
